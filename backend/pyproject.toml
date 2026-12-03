@@ -1,0 +1,11 @@
+[project]
+name = "agentshield-backend"
+version = "0.1.0"
+description = "Persistent Provenance-Aware Security Gateway for Autonomous AI Agents"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

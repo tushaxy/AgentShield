@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #111111;
+  --primary-active: #242424;
+  --ink: #111111;
+  --body: #374151;
+  --muted: #6b7280;
+  --muted-soft: #898989;
+  --hairline: #e5e7eb;
+  --hairline-soft: #f3f4f6;
+  --canvas: #ffffff;
+  --surface-soft: #f8f9fa;
+  --surface-card: #f5f5f5;
+  --surface-dark: #101010;
+  --surface-dark-elevated: #1a1a1a;
+  --on-dark-soft: #a1a1aa;
+  --brand-accent: #3b82f6;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-inter), sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.cal-card {
+  background-color: #f5f5f5;
+  border-radius: 12px;
+}
+
+.cal-mockup-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cal-btn-primary {
+  background-color: #111111;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  height: 40px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 120ms ease;
+}
+
+.cal-btn-primary:hover {
+  background-color: #242424;
+}
+
+.cal-btn-secondary {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  height: 40px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cal-btn-secondary:hover {
+  background-color: #f8f9fa;
+}
+
+.cal-input {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+
+.cal-input:focus {
+  outline: none;
+  border-color: #111111;
+}
